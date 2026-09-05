@@ -1,1 +1,156 @@
+/* Reset căn bản */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
 
+body {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* ==========================================
+   CÂU 2: ĐỊNH DẠNG HEADER (DÙNG POSITION)
+   ========================================== */
+header {
+    position: relative;
+    height: 80px;
+    background-color: #fff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+#shop-title {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    color: red;
+    font-size: 28px;
+}
+
+nav {
+    position: absolute;
+    right: 20px;
+    top: 28px;
+}
+
+nav a {
+    display: inline-block;
+    margin-left: 15px;
+    text-decoration: none;
+    color: #1e90ff;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   CÂU 3: TIÊU ĐỀ NỔI BẬT (DÙNG ID)
+   ========================================== */
+#featured-title {
+    color: red;
+    font-size: 24px;
+    margin: 30px 0 20px 40px;
+}
+
+/* ==========================================
+   CÂU 4: SẢN PHẨM (DÙNG DISPLAY INLINE-BLOCK - KHÔNG FLEX)
+   ========================================== */
+.product-container {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.card {
+    display: inline-block; /* Không dùng flex/grid theo yêu cầu đề bài */
+    width: 28%;
+    vertical-align: top;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin: 0 1%;
+    text-align: left;
+    background-color: #fff;
+}
+
+.product-img {
+    display: block;
+    margin: 0 auto 15px auto;
+    max-height: 120px;
+    width: auto;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* ==========================================
+   CÂU 5: NÚT THÊM VÀO GIỎ (BOX MODEL)
+   ========================================== */
+.btn-add {
+    padding: 8px 16px;
+    border: 1px solid #1e90ff;
+    background-color: #fff;
+    color: #1e90ff;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-add:hover {
+    background-color: #1e90ff;
+    color: #fff;
+}
+
+/* ==========================================
+   CÂU 6: BẢNG GIÁ SẢN PHẨM
+   ========================================== */
+.section-title {
+    font-size: 22px;
+    margin: 20px 0 15px 40px;
+}
+
+.price-table {
+    width: 92%;
+    margin: 0 auto 40px auto;
+    border-collapse: collapse;
+}
+
+.price-table th, .price-table td {
+    border: 1px solid #e0e0e0;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.price-table th {
+    font-weight: bold;
+    background-color: #fafafa;
+}
+
+.price-table td:first-child {
+    width: 15%;
+}
+
+.price-table td:nth-child(2) {
+    width: 50%;
+}
+
+/* ==========================================
+   CÂU 7: FOOTER
+   ========================================== */
+footer {
+    border-top: 1px solid #e0e0e0;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+}
